@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Office 修订痕迹读取",
+    "description": "默认读取 Word .docx 的审阅修订（w:ins/w:del、移动、格式修订，含作者日期）与红字/彩色字体，以及 Excel .xlsx 的删除线（整格与富文本片段）和红字/彩色字体。提供 office_revisions 工具，并把使用约定写入系统提示。"
+  }
+}

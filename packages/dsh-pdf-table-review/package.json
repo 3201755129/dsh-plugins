@@ -1,0 +1,118 @@
+{
+  "name": "@3201755129/dsh-pdf-table-review",
+  "version": "0.2.14",
+  "description": "Review-annotation enhanced fork of dsh-pdf-table (upstream v0.2.11): text-layer PDF table extraction to CSV plus FreeText textboxes, Square boxes, Line arrows and StrikeOut annotations; no OCR.",
+  "type": "module",
+  "main": "./lib/plugin/index.js",
+  "types": "./lib/plugin/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/plugin/index.d.ts",
+      "default": "./lib/plugin/index.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README-en.md",
+    "README-es.md",
+    "README-pt.md",
+    "README-hi.md",
+    "TROUBLESHOOTING.md",
+    "samples",
+    "docs/assets",
+    "locale/*.json",
+    "icon.svg",
+    "CHANGELOG.md",
+    "NOTICE",
+    "THIRD-PARTY-NOTICES",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "demo": {
+      "sample": "samples/quickstart/input/table-demo.pdf",
+      "prompt": "把这个 PDF 里的表格提取成 CSV，保留原来的行列结构。",
+      "expect": "samples/quickstart/expected/result.json",
+      "screenshot": "docs/assets/quickstart.png",
+      "reads": [
+        "用户指定的 PDF（样例：samples/quickstart/input/table-demo.pdf）"
+      ],
+      "writes": [
+        "$DSH_HOME/dsh-pdf-table/"
+      ],
+      "network": false,
+      "external": []
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-alpha.1",
+    "node": ">=24.9.0 <25"
+  },
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "check": "pnpm run lint && pnpm run typecheck && pnpm test && pnpm gate",
+    "build": "tsc -p tsconfig.json",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "gate": "node scripts/gate.mjs",
+    "make:sample": "node scripts/make-sample.mjs",
+    "quickstart": "node samples/quickstart/run.mjs --check",
+    "prepublishOnly": "npm run build && node scripts/lint.mjs && node scripts/gate.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "pdf",
+    "table",
+    "csv",
+    "pdfjs",
+    "pdf-annotations",
+    "review",
+    "clinical"
+  ],
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.5 <5.0.0 || ~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-rc.3 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+  },
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.4.394"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.1",
+    "@types/node": "^24.0.0",
+    "pdf-lib": "1.17.1",
+    "typescript": "7.0.2"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "icon": "icon.svg",
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3201755129/dsh-plugins.git",
+    "directory": "packages/dsh-pdf-table-review"
+  },
+  "homepage": "https://github.com/3201755129/dsh-plugins/tree/main/packages/dsh-pdf-table-review#readme",
+  "bugs": {
+    "url": "https://github.com/3201755129/dsh-plugins/issues"
+  }
+}

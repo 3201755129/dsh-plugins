@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shell Killer annotations",
+    "description": "Reads a clinical TFL shell .docx, inspects tables, figures, listings and footnotes, and writes a new copy with green italic SAS macro annotations while checking original content and formatting. The source is never overwritten. Optional K_F figure columns are inferred from shell text and should be reviewed via the audit warnings."
+  }
+}

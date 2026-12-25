@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "项目助理",
+    "description": "为执行 Agent 整理项目资料、口径、交接与 SOP。S1/S2 提供 init、status、map、brief [refresh] 与新会话首请求前一次简报注入。S3 提供显式 /assistant close：冻结会话增量、仅人类命令调用模型、严格证据校验、pending 提案与冲突问题，并确定性地聚合同一成功流程的跨独立会话建议。S4 提供人类 proposals/show/approve/reject：baseHash 复核、已校验备份、保留原字节的原子追加、回读校验、审计与拒绝抑制；人侧待审入口与侧边栏跨项目收件箱可点卡片审批。S5 增加 /assistant sop 草案、sop update 更新草案与人类批准的 SOP 新建/更新、/assistant audit 基础漂移审计、questions/resolve 冲突闭环，以及 Worker 唯一只读工具 project_assistant_lookup（只返回生效决定/交接/待办/SOP 与来源）。自动 SOP 发现只显示跨会话“建议起草 SOP”候选，不自动起草或生效。只有人类批准会修改权威文件；无模型审批工具、自动应用、自动 close 或深度 LLM 审计。"
+  }
+}

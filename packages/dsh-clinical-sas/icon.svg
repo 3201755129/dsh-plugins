@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Clinical SAS toolkit">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f766e"/>
+  <path d="M24 12h16M28 12v12L18 42a8 8 0 0 0 7 12h14a8 8 0 0 0 7-12L36 24V12" fill="none" stroke="#ecfeff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22.5 38h19" fill="none" stroke="#ecfeff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 45l3.5 3.5L38 41" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="50" width="6" height="6" rx="1.5" fill="#2dd4bf" opacity="0.85"/>
+  <rect x="21" y="46" width="6" height="10" rx="1.5" fill="#2dd4bf" opacity="0.65"/>
+</svg>

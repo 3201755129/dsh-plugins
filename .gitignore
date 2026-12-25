@@ -1,0 +1,10 @@
+node_modules/
+.tmp/
+*.tgz
+*.log
+evidence/
+ACCEPTANCE.csv
+PUBLISH-STATUS.md
+packages/dsh-pdf-table-review/.github/
+__pycache__/
+*.pyc

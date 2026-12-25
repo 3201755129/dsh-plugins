@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Office revision marks reader",
+    "description": "Reads Word .docx Track Changes (w:ins/w:del, moves, formatting revisions with author/date) and red/coloured fonts, plus Excel .xlsx strikethrough (whole cells and rich-text runs) and red/coloured fonts. Provides the office_revisions tool and records the default-reading rule in the system prompt."
+  }
+}

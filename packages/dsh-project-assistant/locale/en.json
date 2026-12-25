@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project assistant",
+    "description": "Keeps project files, rules, handoffs and SOPs usable for the working agent. S1/S2 provide init, status, map and brief [refresh] with a sourced file map and deterministic brief injected once before a new session's first request. S3 adds explicit /assistant close with frozen session increments, human-command-only model call, strict evidence validation, pending proposals and conflict questions, plus deterministic aggregation of repeated successful flows across independent sessions. S4 adds human proposals/show/approve/reject with baseHash re-check, verified backup, atomic append, read-back verification, audit and reject suppression. The human review dock and cross-project inbox let the owner approve or reject cards without commands. S5 adds /assistant sop drafting, explicit sop update update-draft creation, human-approved new/updated SOP files, /assistant audit deterministic drift reports, questions/resolve for open conflicts, and exactly one read-only Worker tool project_assistant_lookup (active decisions/handoffs/todos/SOPs with sources only). Automatic SOP discovery only shows cross-session draft suggestions; it never drafts or applies automatically. Only human approval changes authoritative files; there are no model approval tools, auto-apply, automatic close or deep LLM audit."
+  }
+}

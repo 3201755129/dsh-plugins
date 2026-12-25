@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "临床 SAS 工具箱",
+    "description": "SAS 9.4 批处理（真实退出码 + ERROR/WARNING 计数）、P/V 三层数据集比对、DSH 项目骨架，以及 sas-analyst / pv-compare 两个技能。",
+    "detail": "docs/DETAIL.md"
+  }
+}

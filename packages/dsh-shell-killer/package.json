@@ -1,0 +1,46 @@
+{
+  "name": "dsh-shell-killer",
+  "version": "0.1.16",
+  "type": "module",
+  "description": "Add green SAS macro annotations to clinical TFL shell Word documents while preserving the original content.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "clinical",
+    "sas",
+    "tfl",
+    "shell",
+    "docx"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skills/*": "./skills/*"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "python/shell_killer/*.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "skills",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

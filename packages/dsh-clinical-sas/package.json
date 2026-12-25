@@ -1,0 +1,58 @@
+{
+  "name": "@3201755129/dsh-clinical-sas",
+  "version": "1.0.2",
+  "type": "module",
+  "description": "Clinical SAS toolkit for DeepSeek Harness: SAS batch run, three-layer P/V dataset comparison, project scaffold, plus the sas-analyst and pv-compare skills.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "clinical",
+    "sas",
+    "sdtm",
+    "adam"
+  ],
+  "os": [
+    "win32"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skills/*": "./skills/*"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "resources",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3201755129/dsh-plugins.git",
+    "directory": "packages/dsh-clinical-sas"
+  },
+  "homepage": "https://github.com/3201755129/dsh-plugins/tree/main/packages/dsh-clinical-sas#readme",
+  "bugs": {
+    "url": "https://github.com/3201755129/dsh-plugins/issues"
+  }
+}

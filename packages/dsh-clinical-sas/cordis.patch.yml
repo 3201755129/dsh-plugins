@@ -1,0 +1,12 @@
+# clinical-sas bundle: one code plugin (three tools) + one skill provider.
+- insert:
+    - id: clinical-sas
+      name: '@3201755129/dsh-clinical-sas'
+    - id: clinical-sas-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: clinical-sas
+        includeDefaultRoots: false
+        watch: true
+        customSkillDirs:
+          - !!js "process.getBuiltinModule('node:path').join(process.env.DSH_PROFILE_DIR ?? '.', 'node_modules/@3201755129/dsh-clinical-sas/skills')"

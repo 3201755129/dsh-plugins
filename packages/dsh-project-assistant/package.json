@@ -1,0 +1,59 @@
+{
+  "name": "@3201755129/dsh-project-assistant",
+  "version": "0.1.2",
+  "type": "module",
+  "description": "项目助理：项目注册、有界盘点、确定性简报与新会话首请求前一次注入；收尾整理支持 standard 自动触发（Host 每 60 秒检查点兜底轮询 + 唤醒/idle/归档 kick、首次启用基线、每小时次数/每日 token 预算、失败指数退避、项目锁）与显式 /assistant close 兜底，strict 永不自动；只生成待审提案/冲突问题，确定性聚合跨会话 SOP 建议；人类 proposals/show/approve/reject 提供哈希校验、备份、原子写、审计与拒绝抑制；S5 增加 /assistant sop 草案、sop update 更新草案与人类审批、/assistant audit 基础漂移审计、questions/resolve、自动 SOP 发现（仅建议候选），以及 Worker 唯一只读工具 project_assistant_lookup；并带人侧待审入口（胶囊 + 自动整理状态面板 + 侧边栏跨项目收件箱）。仅人类 approve 写权威文件；Worker 无审批/写入工具；D-042 对已登记项目权威路径的普通 write/edit/apply_patch 增加 tools.guard 写保护（非 OS 边界，限制见 README）。",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "project-assistant",
+    "sop",
+    "handoff"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3201755129/dsh-plugins.git",
+    "directory": "packages/dsh-project-assistant"
+  },
+  "homepage": "https://github.com/3201755129/dsh-plugins/tree/main/packages/dsh-project-assistant#readme",
+  "bugs": {
+    "url": "https://github.com/3201755129/dsh-plugins/issues"
+  }
+}

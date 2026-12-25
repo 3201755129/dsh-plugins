@@ -1,0 +1,54 @@
+{
+  "name": "@3201755129/dsh-office-revisions",
+  "version": "0.1.2",
+  "type": "module",
+  "description": "Revision-aware reading of Word .docx (Track Changes + font colour) and Excel .xlsx (strikethrough + font colour).",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "office",
+    "docx",
+    "xlsx",
+    "revisions",
+    "track-changes"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./py/*": "./py/*"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3201755129/dsh-plugins.git",
+    "directory": "packages/dsh-office-revisions"
+  },
+  "homepage": "https://github.com/3201755129/dsh-plugins/tree/main/packages/dsh-office-revisions#readme",
+  "bugs": {
+    "url": "https://github.com/3201755129/dsh-plugins/issues"
+  }
+}

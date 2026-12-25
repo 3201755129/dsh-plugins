@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clinical SAS toolkit",
+    "description": "SAS 9.4 batch runs with real exit codes and log counts, three-layer P/V dataset comparison, DSH-ready project scaffolding, and the sas-analyst / pv-compare skills.",
+    "detail": "docs/DETAIL.md"
+  }
+}

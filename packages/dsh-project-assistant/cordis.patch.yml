@@ -1,0 +1,7 @@
+# project-assistant bundle: one Host adapter (human-only `/assistant` commands,
+# read-only review route) plus a Client half (human review dock/modal).
+# No model tools and no build step.
+- insert:
+    - id: project-assistant
+      name: '@3201755129/dsh-project-assistant'
+      config: {}

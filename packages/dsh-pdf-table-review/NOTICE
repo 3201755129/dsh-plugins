@@ -1,0 +1,10 @@
+dsh-pdf-table
+Copyright 2026 PerryLink
+
+This product includes software developed by PerryLink and third-party
+components listed in THIRD-PARTY-NOTICES.
+
+This package is a modified fork of dsh-pdf-table (based on upstream v0.2.11),
+published under the name dsh-pdf-table-review. Changes include PDF review
+annotation reading (pdf_annotations; annotation-aware pdf_inspect and
+pdf_tables) and an opt-in input-root restriction. See CHANGELOG.md.

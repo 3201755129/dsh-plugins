@@ -1,0 +1,11 @@
+- insert:
+    - id: shell-killer
+      name: 'dsh-shell-killer'
+    - id: shell-killer-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: shell-killer
+        includeDefaultRoots: false
+        watch: true
+        customSkillDirs:
+          - !!js "process.getBuiltinModule('node:path').join(process.env.DSH_PROFILE_DIR ?? '.', 'node_modules/dsh-shell-killer/skills')"
